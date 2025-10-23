@@ -1,0 +1,5 @@
+{
+  "name": "AI Web Architect",
+  "description": "An AI-powered desktop-like application for generating complete web pages using HTML, Tailwind CSS, JavaScript, and PHP. Features a chat interface to interact with an AI assistant, tabbed code editors, and a live preview.",
+  "requestFramePermissions": []
+}
